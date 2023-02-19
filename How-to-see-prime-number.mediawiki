@@ -8,6 +8,8 @@ Z(Zahlen) = {..., -3, -2, -1, 0, 1, 2, 3, ...}
 
 closure : The calculation results are included in the same set
 
+Integer is not closed for division.
+
 divisor (약수)
 
 multiple (배수)
@@ -15,4 +17,19 @@ multiple (배수)
 common divisor(공약수)
 
 common multiple(공배수)
+
+Integer is closed for division by using divisor
+
+unit(단위수) is common divisor for all number. 
+
+trivial divisor = 1, -1, x, -x
+
+prime number : 자명 약수 이외에 약수를 가지지 않는 2 이상의 정수
+
+정수론: 모든 정수는 반드시 소수와 단위수만의 곱으로 나타낼 수 있다.
+
+소수는 정수를 곱셈으로 구성하는 최소 단위
+
+
+
 
