@@ -5,3 +5,14 @@ negative = {-1, -2, -3, ...}
 integer(Z) = {natural_number, 0, negative}
 
 Z(Zahlen) = {..., -3, -2, -1, 0, 1, 2, 3, ...}
+
+closure : The calculation results are included in the same set
+
+divisor (약수)
+
+multiple (배수)
+
+common divisor(공약수)
+
+common multiple(공배수)
+
